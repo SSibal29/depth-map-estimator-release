@@ -1,7 +1,9 @@
 {
  "schema": "depth-control/1",
- "default": "active",
- "codes": {},
+ "default": "paused",
+ "codes": {
+  "DME-EZUW-L9QN": "active"
+ },
  "release": null,
  "updated": "2026-12-14 16:05",
  "feedback": {
